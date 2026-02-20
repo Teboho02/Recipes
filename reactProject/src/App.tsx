@@ -1,7 +1,7 @@
 import Home from './pages/home'
 import LoginForm from './components/loginForm';
 import withAuth from './hoc/withAuth';
-
+import createAccountPage from './pages/createAccount';
 const Homepage = withAuth(Home);
 import { Route, Routes } from "react-router-dom";
 const App = () => {
